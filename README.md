@@ -36,3 +36,9 @@
 2. Import the node red flow.
 3. Open the "Fetch Axon Devices" function and fill in your Agency Name, Partner ID, Client ID, Client Secret, and Agency Acronym.
 4. Edit your server connections by editing the "Axon Body" and "Axon Fleet" nodes.  You will need to replace your host, port, and import your certificate/key files for the TLS connection.
+
+## License
+
+GNU Affero General Public License v3.0 or later (`AGPL-3.0-or-later`). See `LICENSE`.
+
+Portions of this flow are derived from [dfpc-coe/etl-axon](https://github.com/dfpc-coe/etl-axon), which is licensed under the MIT License. That MIT-licensed code remains under its original terms and copyright notice; MIT is compatible with the AGPL.
