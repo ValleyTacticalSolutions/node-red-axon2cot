@@ -1,5 +1,7 @@
 <h1 align='center'>node-red-axon2cot</h1>
 
+**Version:** 1.0.0
+
 <p align='center'>A node red flow using an Axon API key to create COT messages to be sent to a TAK server.</p>
 
 <p align='center'>Pulls both Axon Body and Axon Fleet details and locations.</p>
